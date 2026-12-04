@@ -1,0 +1,6 @@
+# made by the builds; never committed
+build/
+dist/
+__pycache__/
+selftest.json
+nexus.log
