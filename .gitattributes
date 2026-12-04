@@ -1,0 +1,5 @@
+# Keep every file byte for byte as it is committed. Without this, git on the
+# Windows build machine turns the page's line ends into CR LF, so the page
+# inside the Windows app would differ from the one in the other apps (it
+# would still work the same, since a browser reads both alike).
+* -text
